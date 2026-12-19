@@ -1,5 +1,7 @@
 # Markdown Table Builder
 
+[![CI](https://github.com/arghhub666/markdown-table-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/markdown-table-builder/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/markdown-table-builder)
+
 Free AI-agent skill: turn CSV, TSV, or rows pasted from a spreadsheet
 into a clean Markdown table, and turn a Markdown table back into CSV.
 
@@ -40,3 +42,18 @@ on commas.
 It converts pasted values, so spreadsheet formatting, formulas, and
 merged cells do not carry over. Escaped pipes and `<br>` in cells
 work on GitHub, GitLab, and most wiki tools.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `scripts/mdtable.py`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/markdown-table-builder
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
